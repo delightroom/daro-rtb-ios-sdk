@@ -5,7 +5,7 @@ let package = Package(
     platforms: [.iOS(.v13)],
     products: [.library(name: "DaroBid", targets: ["DaroBid", "PrebidMobile"])],
     targets: [
-        .binaryTarget(name: "DaroBid", url: "https://github.com/delightroom/daro-rtb-ios-sdk/releases/download/26.12.1000/DaroBid-26.12.1000.zip", checksum: "ba74d8f33a36acb9b9a59f9086105f944857c2089a276945b5b6adc8e41242ac"),
+        .binaryTarget(name: "DaroBid", url: "https://github.com/delightroom/daro-rtb-ios-sdk/releases/download/26.12.3000/DaroBid-26.12.3000.zip", checksum: "7dbbdb283655fc56a74f28c95cf695697026b08aa264290fc4d0fc5f14f3f862"),
         .target(name: "PrebidMobile", path: "Sources/PrebidMobile", resources: [.process("Resources/PrivacyInfo.xcprivacy"), .process("Resources/mraid.js"), .process("Resources/omsdk.js"), .copy("Resources/DaroBidOMSDKPrivacy.bundle")])
     ]
 )
